@@ -12,5 +12,5 @@ jobs:
     - uses: actions/first-interaction@v1
       with:
         repo-token: ${{ secrets.GITHUB_TOKEN }}
-        issue-message: "Message that will be displayed on users' first issue Imran"
+        issue-message: "Some changes have been made, Imran. Please review the issue/defect/bug"
         pr-message: "Message that will be displayed on users' first pull request Imran"
