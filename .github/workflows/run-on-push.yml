@@ -2,7 +2,7 @@ name: Run App on Push
 on:
   push:
     branches:
-      -main
+      - main
 jobs:
   run-app:
     runs-on: ubuntu-latest
