@@ -1,4 +1,4 @@
-name: Run App on Push
+name: Run App on Push without build
 on:
   push:
     branches:
