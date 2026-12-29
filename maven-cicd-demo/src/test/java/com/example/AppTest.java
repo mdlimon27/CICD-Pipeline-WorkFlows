@@ -35,4 +35,20 @@ public class AppTest
     {
         assertTrue( true );
     }
+    
+    
+    /*A sample jUnit test automation script
+     * 
+     * Created by: Md Shahajada Imran
+     * Creation date: 12/28/2026
+     * 
+     * */ 
+    
+    public void testName() {
+    	String vName="Md Shahajada Imran";
+    	String vExpectedName="Md Shahajada Imran";
+    	boolean bCheck=vName.equals(vExpectedName); //Checking expected value and actual value are same or not.
+    	System.out.println(bCheck);
+    	assertTrue(bCheck);
+    }
 }
